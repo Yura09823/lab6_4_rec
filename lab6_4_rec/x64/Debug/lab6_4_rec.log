@@ -1,0 +1,5 @@
+﻿  lab6_4_rec.cpp
+C:\Users\Admin\source\repos\lab6_4_rec\lab6_4_rec\lab6_4_rec.cpp(20,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Admin\source\repos\lab6_4_rec\lab6_4_rec\lab6_4_rec.cpp(149,38): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Admin\source\repos\lab6_4_rec\lab6_4_rec\lab6_4_rec.cpp(149,33): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  lab6_4_rec.vcxproj -> C:\Users\Admin\source\repos\lab6_4_rec\x64\Debug\lab6_4_rec.exe

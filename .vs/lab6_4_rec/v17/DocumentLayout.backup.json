@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA9CA3BE-4245-473E-A12E-D57B5FD9FDDD}|lab6_4_rec\\lab6_4_rec.vcxproj|C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\lab6_4_rec\\lab6_4_rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DA9CA3BE-4245-473E-A12E-D57B5FD9FDDD}|lab6_4_rec\\lab6_4_rec.vcxproj|solutionrelative:lab6_4_rec\\lab6_4_rec.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-29T15:57:41.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab6_4_rec.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\lab6_4_rec\\lab6_4_rec.cpp",
+              "RelativeDocumentMoniker": "lab6_4_rec\\lab6_4_rec.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\lab6_4_rec\\lab6_4_rec\\lab6_4_rec.cpp",
+              "RelativeToolTip": "lab6_4_rec\\lab6_4_rec.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-23T18:09:56.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
